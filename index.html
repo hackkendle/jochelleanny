@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>❤ 2-Month Anniversary ❤</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ff4b5c, #ff758c, #ffb199);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+
+    /* Gate Form */
+    #gate {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 2rem;
+      border-radius: 1.5rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      text-align: center;
+      max-width: 350px;
+      width: 90%;
+      animation: pop 1s ease;
+    }
+
+    #gate h2 {
+      color: #c0392b;
+      margin-bottom: 1rem;
+    }
+
+    #gate input {
+      padding: 0.8rem;
+      width: 80%;
+      margin: 0.5rem 0;
+      border-radius: 0.8rem;
+      border: 2px solid #e74c3c;
+      outline: none;
+      font-size: 1rem;
+    }
+
+    #gate button {
+      padding: 0.8rem 1.5rem;
+      border: none;
+      background: #e74c3c;
+      color: white;
+      font-weight: bold;
+      border-radius: 0.8rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #gate button:hover {
+      background: #c0392b;
+    }
+
+    #error {
+      color: #e74c3c;
+      margin-top: 1rem;
+      font-weight: bold;
+    }
+
+    @keyframes pop {
+      from {transform: scale(0.7); opacity: 0;}
+      to {transform: scale(1); opacity: 1;}
+    }
+
+    /* Hidden content */
+    #content {
+      display: none;
+      width: 100%;
+      padding: 2rem;
+      text-align: center;
+      position: relative;
+    }
+
+    h1 {
+      color: white;
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+    }
+
+    /* Sticky notes */
+    .note {
+      display: inline-block;
+      background: #fff3cd;
+      padding: 1rem;
+      margin: 1rem;
+      width: 250px;
+      height: 250px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      border-radius: 1rem;
+      position: relative;
+      transform: rotate(-2deg);
+      transition: transform 0.3s, box-shadow 0.3s;
+      overflow: hidden;
+    }
+
+    .note:hover {
+      transform: rotate(0deg) scale(1.05);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+
+    .note textarea, .note input, .note video, .note img {
+      width: 245px;
+      height: 245px;
+      border: none;
+      outline: none;
+      background: transparent;
+      resize: none;
+      object-fit: cover;
+      border-radius: 0.8rem;
+    }
+
+    /* Floating hearts */
+    .heart {
+      position: fixed;
+      bottom: -10px;
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 20px;
+      animation: floatUp 6s linear infinite;
+    }
+
+    @keyframes floatUp {
+      0% {transform: translateY(0) scale(1); opacity: 1;}
+      100% {transform: translateY(-120vh) scale(1.5); opacity: 0;}
+    }
+
+    @media (max-width: 768px) {
+      .note {
+        width: 90%;
+        height: 200px;
+      }
+    }
+    .notemain {
+      display: inline-block;
+      background: #fff3cd;
+      padding: 1rem;
+      margin: 1rem;
+      width: 300px;
+      height: 300px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      border-radius: 1rem;
+      position: relative;
+      transform: rotate(-2deg);
+      transition: transform 0.3s, box-shadow 0.3s;
+      overflow: hidden;
+    }
+
+    .notemain:hover {
+      transform: rotate(0deg) scale(1.05);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Gate Section -->
+  <div id="gate">
+    <h2>💌 Enter Your Love Code 💌</h2>
+    <input type="password" id="code" placeholder="Enter Code...">
+    <br>
+    <button onclick="checkCode()">Unlock ❤</button>
+    <div id="error"></div>
+  </div>
+
+  <!-- Content Section -->
+  <div id="content">
+    <h1>Happy 2-Month Anniversary, My Love ❤</h1>
+
+    <div class="notemain" ><p>
+Two Months With You
+
+Two months have passed, my darling, my dear,
+Yet every moment with you feels crystal clear.
+Your smile’s a sunrise, your touch a song,
+With you in my arms, I finally belong.
+
+Each day with you is a dream come true,
+My heart beats louder, all because of you.
+In laughter, in whispers, in love’s gentle glow,
+You’ve painted my world with colors I never knew.
+
+If two months can feel this pure, this bright,
+Imagine forever, holding you tight.
+So here’s my vow, so simple, so true—
+Every heartbeat of mine belongs to you.
+    </p></div>
+    <br>
+    <div class="note"><img src="image 1(holding hands).jpg"></div>
+    <div class="note"><img src="img2.jpg"></div>
+    <div class="note"><img src="img3.jpg"></div>
+    <br>
+    <div class="note"><video src="mapangs.mp4" autoplay controls></video></div>
+    <div class="note"><video src="video.mp4" autoplay controls></video></div>
+    <div class="note"><video src="tanker.mp4" autoplay controls></video></div>
+   
+  </div>
+
+  <audio id="bgMusic" loop autoplay muted><source src="bg music.mp3" type="audio/mpeg"></audio>
+  <script>
+    const correctCode = "Jochelle"; // <-- You can set your unique code here
+
+    function checkCode() {
+      const input = document.getElementById("code").value;
+      const error = document.getElementById("error");
+      if (input === correctCode) {
+        document.getElementById("gate").style.display = "none";
+        document.getElementById("content").style.display = "block";
+        startHearts();
+      } else {
+        error.textContent = "❌ Wrong code, try again with love!";
+      }
+    }
+    //Unmute BG MUSIC after user interacts with anywhere
+    document.body.addEventListener("click",()=>
+{
+    const music =
+    document.getElementById("bgMusic");
+    music.muted = false;
+    music.play();
+});
+    // Floating hearts
+    function startHearts() {
+      setInterval(() => {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.textContent = "❤";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = Math.random() * 20 + 15 + "px";
+        document.body.appendChild(heart);
+        setTimeout(() => {heart.remove();}, 6000);
+      }, 800);
+    }
+
+
+    // Preview image inside note
+   // function previewImage(event, element) {
+    //  const file = event.target.files[0];
+      //if (file) {
+        //const img = document.createElement("img");
+        //img.src = URL.createObjectURL(file);
+        //element.parentElement.innerHTML = "";
+        //element.parentElement.appendChild(img);
+      //}
+    //}
+
+    // Preview video inside note
+    //function previewVideo(event, element) {
+      //const file = event.target.files[0];
+      //if (file) {
+        //const video = document.createElement("video");
+        //video.src = URL.createObjectURL(file);
+        //video.controls = true;
+        //element.parentElement.innerHTML = "";
+        //element.parentElement.appendChild(video);
+      //}
+    //}
+  </script>
+</body>
+</html>
